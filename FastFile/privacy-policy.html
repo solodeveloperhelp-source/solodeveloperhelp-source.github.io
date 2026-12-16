@@ -1,58 +1,147 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index,follow">
-<title>Privacy Policy — FastFile</title>
-<style>
-:root{color-scheme:light dark;--bg:#f4f5f7;--card:#fff;--text:#202124;--muted:#62666d;--line:#e4e6eb;--accent:#2878e8}
-@media(prefers-color-scheme:dark){:root{--bg:#111318;--card:#1c2028;--text:#f1f3f4;--muted:#b3bac5;--line:#343a46;--accent:#78adff}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-main{width:min(900px,calc(100% - 32px));margin:32px auto;padding:clamp(24px,5vw,56px);background:var(--card);border-radius:24px;box-shadow:0 8px 32px #0000000b}
-h1{font-size:clamp(2rem,5vw,2.65rem);line-height:1.18;letter-spacing:-.035em;margin:0 0 12px} .date{color:var(--muted);margin:0 0 32px}
-section{padding:24px 0;border-top:1px solid var(--line)}h2{font-size:1.25rem;line-height:1.35;margin:0 0 12px}p{margin:0 0 14px}p:last-child{margin-bottom:0}ul{margin:0 0 14px;padding-left:1.35rem}li{padding-left:.15rem;margin:.35rem 0}a{color:var(--accent);overflow-wrap:anywhere}
-footer{border-top:1px solid var(--line);padding-top:20px;margin-top:8px;color:var(--muted);font-size:.95rem}
-@media(max-width:560px){main{width:100%;margin:0;border-radius:0;padding:28px 22px}body{font-size:15.5px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FastFile — Privacy policy</title>
+  <style>
+    :root { color-scheme: light dark; --background: #f3f5f8; --surface: #ffffff; --text: #18202e; --muted: #536176; --link: #155bb8; --border: #dce2eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; background: var(--background); color: var(--text); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    main { max-width: 900px; margin: 0 auto; padding: clamp(20px, 5vw, 48px); border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 24px; font-size: .95rem; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.25; }
+    h2 { margin: 32px 0 12px; font-size: 1.25rem; line-height: 1.4; }
+    p { margin: 0 0 16px; }
+    .date { color: var(--muted); }
+    a { color: var(--link); overflow-wrap: anywhere; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    li { margin: 6px 0; }
+    ul { padding-left: 24px; }
+    @media (prefers-color-scheme: dark) { :root { --background: #10151e; --surface: #19212e; --text: #edf2f9; --muted: #b5c1d2; --link: #90c2ff; --border: #334156; } }
+    @media print { body { padding: 0; background: white; color: black; } main { max-width: none; padding: 0; border: 0; } nav { display: none; } a { color: inherit; } }
+  </style>
 </head>
-<body><main>
-<h1>Privacy Policy</h1>
-<p class="date">Revision date: 2026-11-13</p>
-<section><h2>About the app</h2><p>FastFile is a file manager for local viewing and management of files on the device. The app can perform conversion, archiving, extraction, media viewing, APK file handling, and file exchange on the local network. The main functions do not require an account, registration, or a permanent internet connection.</p></section>
-<section><h2>What data the app uses</h2><ul><li>Local files, folders, and Android metadata</li><li>Installed-app information when the user opens the apps section</li><li>Local FastFile settings such as language, theme, interface, security, trash, and other preferences</li><li>Bug report information if the user chooses to send a report to the developer</li><li>Firebase usage and diagnostic information when that setting is enabled</li><li>Local plugin identities, signing information, granted capabilities and enabled or blocked states</li><li>Local app integrity results and security events when local logging is enabled.</li></ul>
-<p>Files, their contents and metadata, the app list, settings, trash information, and activity history are processed on the device. When local logging is enabled, a separate sanitized session log is saved in private app storage for voluntary reports. Local logging is independent of automatic Firebase diagnostics; private logs are excluded from Android backup and are not sent automatically. Manual APK installations may also save a sanitized copy in shared storage.</p></section>
-<section><h2>Purposes of processing</h2><p>Technical diagnostics help identify crash causes; performance analysis helps find slow startup and rendering; error information supports fixes. Remote Config is used to receive remote app configuration. Voluntary reports are used to review the described problem or suggestion and reply to the supplied email. Technical usage events help identify the section where an issue occurred.</p></section>
-<section><h2>What the app does not do</h2><p>FastFile does not require an account or provide its own cloud sync. It does not automatically upload user files to a developer server. Files are transferred through a user action: Share, Open in another app, APK installation, local HTTPS access, casting to TV, or a voluntary report with attachments. This does not exclude Firebase technical data sharing when diagnostics are enabled.</p>
-<p>Optional plugin processing also requires the user to select a file and confirm its transfer. The recipient plugin’s handling of delivered data follows its own permissions and privacy policy.</p></section>
-<section><h2>Permissions</h2><p>FastFile may request file and folder access, All files access, notifications for background operations, vibration, network and Wi‑Fi information, package installation, and installed-app list access. Permissions support user-selected features and Firebase technical diagnostics.</p>
-<p>File access uses Android mechanisms, including document and folder selection and All files access. Users can grant or revoke permissions in Android settings. Revoking access may limit related features; file permissions do not give Firebase independent access to files.</p>
-<p>Existing Root and Shizuku functions use privileges separately granted by the user. SAF, SD cards and USB may require selecting a directory or a system device access grant. Grants can be revoked in Android or Shizuku; the corresponding operations may then be unavailable.</p>
-<p>Optional plugins require explicit confirmation before FastFile grants capabilities and before each selected-file transfer. The confirmation shows the package name, declared developer, version, SHA-256 signing certificate hashes, requested Android permissions and FastFile capabilities. A valid APK signature does not establish the developer’s honesty or the safety of its processing. Unknown plugins are not official and have restricted FastFile capabilities. A plugin’s Android permissions are independent of its FastFile access.</p></section>
-<section><h2>Usage and diagnostics</h2><p>Usage and diagnostics are off by default and enabled only when you choose. The setting on the Bug report screen controls Firebase Analytics, Crashlytics, and Performance Monitoring. Turning it off stops their collection, resets local Analytics data, and deletes unsent Crashlytics reports. It does not delete data already sent.</p>
-<p>Crashlytics may receive the app and Android versions, device model, installation and report identifiers, app state, exception messages, and stack traces. FastFile also sets technical keys for Android API version and device model.</p>
-<p>Performance Monitoring may collect startup duration, foreground and background time, slow and frozen frame metrics where rendering is supported, and information about the app version, OS and device. Automatic metrics depend on the SDK and device. FastFile adds technical timing measurements for opening sections, search and duplicate scans, directory reading and item counting, copying, moving, deleting, renaming, folder creation, properties retrieval, archive creation and extraction, and selected-entry extraction. Measurements may include processed item and byte counts, cache use, storage category and archive format, failures, cancellations, timeouts, retries and long operations. Network operations are measured by duration, connection latency, transferred bytes and transfer rate. Automatic HTTP/S monitoring applies to supported clients; local file access and media streams whose URLs may contain user filenames or paths are excluded from this instrumentation and do not send their URLs to Performance Monitoring. Custom measurements contain no filenames, file paths or contents, search queries, device addresses, passwords or contact details. Collection follows the existing usage and diagnostics setting.</p>
-<p>Analytics may receive technical session events and the section_open event with the opened section name, as well as SDK-generated identifiers and usage information.</p>
-<p>Remote Config fetches parameters when diagnostics are enabled: usage_diagnostics_enabled_default (diagnostics default), show_storage_warning (storage warning), and disable_experimental_features (disable experimental features). The SDK stores fetched values; they do not override the saved user choice. FastFile does not start a new fetch when diagnostics are off. Firebase requests may include an installation identifier, app version, language, and technical network information, including an IP address.</p>
-<p>FastFile does not add user file contents, filenames, full local paths, or the address book to its own Firebase events and keys. However, automatic exception messages and SDK information may contain additional data if it occurs in an error or request.</p></section>
-<section><h2>Third-party technical services</h2><p>Google Firebase is a third-party provider of Analytics, Crashlytics, Performance Monitoring, and Remote Config. Google processes technical data under its own policies. User-selected casting to TV uses Google Cast. Official documents:<br>Firebase Privacy and Security: https://firebase.google.com/support/privacy<br>Google Privacy Policy: https://policies.google.com/privacy</p></section>
-<section><h2>Voluntary bug reports</h2><p>A report contains the required description, date and time; report type; category and reply email if supplied; FastFile version and package, Android version, manufacturer, device model, board information, and report creation time. The user can include a sanitized diagnostic log and selected screenshots or files with their original data and filenames. A review appears first, then Gmail or the system app chooser opens; the user confirms sending in the selected app. The developer receives this information and email details, including the sender address. Avoid unnecessary personal data; log sanitization cannot guarantee removal of every sensitive detail from arbitrary text and attachments.</p></section>
-<section><h2>Media, PDF tools and plugins</h2><p>Photos, video, audio, PDF tools, conversion, archiving, extraction, and file viewing are processed locally on the device. Transfers to other apps, devices or optional plugins require a user action.</p>
-<p>When Cast to TV is started, the selected video or its network address is passed to the chosen Google Cast device. Local video may use a temporary HTTP stream on the local network; this is separate from local HTTPS access. Users select the receiver and stop casting themselves.</p>
-<p>Plugins are separate Android apps. For a confirmed operation, FastFile exposes a read-only snapshot of the selected file for at most two minutes. Plugin API does not expose FastFile’s private directories or unrestricted file browsing. OCR images are re-encoded without the original EXIF metadata. A plugin may retain delivered data or transfer it using its own Android permissions and services. Review its developer’s privacy policy. Revoking access ends new Plugin API access and transfers controlled by FastFile; it cannot erase data already delivered to the plugin.</p>
-<p>For faster previews, FastFile may extract archive files to its internal cache and keep thumbnails in memory or a local cache. Previews of hidden images and videos are created after the vault is unlocked; the hidden file list uses separate temporary decrypted copies that are deleted after processing. Thumbnails for this list are kept only in memory during the unlocked session. If the process crashes, temporary copies may remain until cache cleanup. These operations do not send files or thumbnails to the developer’s server.</p>
-<p>Unused cached files have a shared budget of 20 MiB and are cleaned automatically. Active working copies, files handed to other apps, and data needed for recovery may temporarily use more space. They are protected while in use; unnecessary temporary files are removed after release, and recovery copies are kept until recovery can safely finish.</p></section>
-<section><h2>Launch lock and biometrics</h2><p>Launch lock stores its settings locally. Biometric verification is performed by the Android system component; FastFile does not receive or store fingerprints, face data or other biometric templates.</p></section>
-<section><h2>Storage and protection</h2><p>Local app data is stored on the device. Archive operations and conversion run locally with files selected by the user. Protected local HTTPS access works only after the user starts it and only within the available network. Firebase technical diagnostic data is transmitted in encrypted form. Launch lock protects access to the FastFile interface but does not replace Android screen lock, device encryption, or backups of important files.</p>
-<p>Local settings, the private diagnostic log, and temporary files are in app storage. Uninstalling FastFile removes its private Android app data; user files and trash in shared storage are not automatically removed. Some settings may be backed up and restored by Android if system backup is enabled. App backup rules exclude diagnostic logs, protected settings, and the hidden vault.</p>
-<p>Transferred technical information may be stored by Firebase, and voluntary reports by the developer and email providers. Retention depends on Firebase policies, service settings, and report handling; no fixed period is specified here. Uninstalling the app or disabling diagnostics does not delete data already sent. Processing or deletion questions can be sent to solo.developer.help@gmail.com; available actions depend on the service and the ability to locate the relevant data.</p>
-<p>FastFile uses Android system mechanisms for file access; users control permissions. Protective measures reduce risks but cannot provide absolute security.</p>
-<p>HiddenVault stores encrypted files and an encrypted index in the internal app directory. Viewing and restoring create temporary decrypted copies in the cache; interrupted operations may retain encrypted backups and recovery records. Service cache cleanup must preserve encrypted data when the index fails. The vault password is not sent to the developer. Uninstalling the app removes its internal vault; system backup of HiddenVault is disabled. Save important files outside the vault before uninstalling. The developer cannot recover a forgotten password.</p>
-<p>FastFile verifies its installed package and signatures locally, without a developer server. Check results and local security events are not sent automatically. A confirmed modification can block regular app functions; an incomplete check may require retrying. Root access alone is not proof that FastFile was modified. Plugin identities and granted capabilities are stored locally in encrypted app storage excluded from Android backup. Local logs contain technical event labels and sanitized error traces; file contents, passwords, tokens and arbitrary action details are omitted.</p></section>
-<section><h2>Trash and deletion</h2><p>When trash is enabled, deleted files may be moved to .fastfile_trash. If the user chooses permanent deletion or empties the trash, recovery through the app may be impossible.</p></section>
-<section><h2>User choices and privacy questions</h2><p>Users can opt out of optional automatic diagnostics on the Bug report screen, separately choose logs and attachments for a voluntary report, manage Android permissions, and stop network access or casting. The app has no function for deleting data already sent to Firebase. Privacy, processing, or deletion requests can be sent to solo.developer.help@gmail.com.</p>
-<p>Local logging can be disabled in Settings, independently of Firebase diagnostics. Disabling it stops local recording and log export, but does not automatically erase existing files. Plugin access can be revoked, disabled or locally blocked in the plugin screen; this does not revoke the plugin’s separate Android permissions or delete copies already received. Android settings control those permissions and uninstalling the plugin.</p></section>
-<section><h2>Children</h2><p>FastFile is not specifically intended to collect personal data from children. Do not include unnecessary information about children in voluntary reports or attachments. Questions about such data can be sent to the developer at the listed email.</p></section>
-<section><h2>Policy changes</h2><p>This policy may be updated when app features, permissions, Firebase diagnostics, file tools, or Google Play requirements change. The current version is shown inside FastFile and may also be published on the developer website.</p></section>
-<footer>FastFile · SoloDeveloperHelp</footer>
-</main></body></html>
+<body>
+  <main>
+    <nav aria-label="Legal documents">
+      <a href="privacy-policy.html" aria-current="page">Privacy policy</a>
+      <a href="terms-of-use.html">Terms of use</a>
+    </nav>
+    <header>
+      <h1>FastFile — Privacy policy</h1>
+      <p class="date">Revision date: 2026-12-16</p>
+    </header>
+    <section aria-labelledby="privacy_section_about_title">
+      <h2 id="privacy_section_about_title">About the app</h2>
+      <p>FastFile is a file manager for local viewing and management of files on the device. The app can perform conversion, archiving, extraction, media viewing, APK file handling, and file exchange on the local network. The main functions do not require an account, registration, or a permanent internet connection.</p>
+    </section>
+    <section aria-labelledby="privacy_section_data_title">
+      <h2 id="privacy_section_data_title">What data the app uses</h2>
+      <ul>
+        <li>Local files, folders, and Android metadata;</li>
+        <li>Installed-app information when using the apps section and cache measurement or cleaning tools;</li>
+        <li>Local FastFile settings such as language, theme, interface, security, trash, and other preferences;</li>
+        <li>Bug report information if the user chooses to send a report to the developer;</li>
+        <li>Firebase usage and diagnostic information when that setting is enabled;</li>
+        <li>Local plugin identities, signing information, granted capabilities and enabled or blocked states;</li>
+        <li>Local app integrity results and security events when local logging is enabled.</li>
+      </ul>
+      <p>Files, their contents and metadata, the app list, settings, trash information, and activity history are processed on the device. When local logging is enabled, a separate sanitized session log is saved in private app storage for voluntary reports. Local logging is independent of automatic Firebase diagnostics; private logs are excluded from Android backup and are not sent automatically. Manual APK installations may also save a separate technical log in shared storage.</p>
+      <p>In standalone APK installs, local logging is enabled by default unless the user disables it; this does not authorize automatic log uploads. The internal log for a voluntary report removes detailed action information. The shared-storage log at логи/fastfile.log can contain filenames and paths, app package names, technical device details, cleaning stages and cache sizes. It is not the same sanitized copy: secret redaction cannot guarantee removal of every personal detail. Review it before sharing. Other apps with suitable storage access may read it; uninstalling FastFile or disabling logs does not remove such external copies.</p>
+    </section>
+    <section aria-labelledby="privacy_section_no_collect_title">
+      <h2 id="privacy_section_no_collect_title">What the app does not do</h2>
+      <p>FastFile does not require an account or provide its own cloud sync. It does not automatically upload user files to a developer server. Files are transferred through a user action: Share, Open in another app, APK installation, local HTTPS access, casting to TV, or a voluntary report with attachments. This does not exclude Firebase technical data sharing when diagnostics are enabled.</p>
+      <p>Optional plugin processing also requires the user to select a file and confirm its transfer. The recipient plugin’s handling of delivered data follows its own permissions and privacy policy.</p>
+    </section>
+    <section aria-labelledby="privacy_section_permissions_title">
+      <h2 id="privacy_section_permissions_title">Permissions</h2>
+      <p>FastFile may request file and folder access, All files access, notifications for background operations, vibration, network and Wi‑Fi information, package installation, and installed-app list access. Permissions support user-selected features and Firebase technical diagnostics.</p>
+      <p>File access uses Android mechanisms, including document and folder selection and All files access. Users can grant or revoke permissions in Android settings. Revoking access may limit related features; file permissions do not give Firebase independent access to files.</p>
+      <p>Existing Root and Shizuku functions use privileges separately granted by the user. SAF, SD cards and USB may require selecting a directory or a system device access grant. Grants can be revoked in Android or Shizuku; the corresponding operations may then be unavailable.</p>
+      <p>Optional plugins require explicit confirmation before FastFile grants capabilities and before each selected-file transfer. The confirmation shows the package name, declared developer, version, SHA-256 signing certificate hashes, requested Android permissions and FastFile capabilities. A valid APK signature does not establish the developer’s honesty or the safety of its processing. Unknown plugins are not official and have restricted FastFile capabilities. A plugin’s Android permissions are independent of its FastFile access.</p>
+    </section>
+    <section aria-labelledby="privacy_section_device_health_title">
+      <h2 id="privacy_section_device_health_title">RAM and cache statistics</h2>
+      <p>In Cleanup Autopilot, FastFile locally displays total, used and available RAM, total app cache and the amount available to clear. Measuring cache requires usage access (PACKAGE_USAGE_STATS), granted separately in Android settings. FastFile reads system storage statistics for the current user, installed-app names, icons and package identifiers, and app cache and storage sizes. FastFile does not add this information to its own Firebase events or keys or automatically send it to the developer.</p>
+      <p>The cleaning list includes apps with measured cache greater than 10 MB (10 × 1024 × 1024 bytes). Total cache can include other apps and smaller amounts, so it can differ from the amount available to clear. Sizes change as apps run, and firmware can restrict measurement. The RAM indicator is informational and does not terminate apps. Usage access can be revoked in Android settings.</p>
+    </section>
+    <section aria-labelledby="privacy_section_cache_cleanup_title">
+      <h2 id="privacy_section_cache_cleanup_title">Cache cleaning through Accessibility</h2>
+      <p>The automatic cleaning sequence is optional and starts only when the user presses Clear cache. The user must separately enable the FastFile service in Android Accessibility settings. Enabling the service alone does not start cleaning.</p>
+      <p>During a started cleaning session, the service reads interface elements on system app-settings pages and the corresponding manufacturer components: labels, element identifiers, button availability and screen bounds. It opens the target app’s storage page, presses Clear cache and a cache-specific confirmation when needed, checks the result, and continues to the next app. Presses use Accessibility actions or gestures. Processing and actions are limited to supported system settings pages; the service is not used to read messages or user file contents. FastFile does not automatically send these screen trees to the developer.</p>
+      <p>A progress overlay shows the app name, stage and progress. Its close button stops further cleaning and returns to FastFile; cache already cleared is not restored. The user controls the service permission and can disable it in Accessibility settings. When local logging is enabled, app package names, stages, cache sizes and operation results may be recorded; logging is explained below.</p>
+    </section>
+    <section aria-labelledby="privacy_section_trash_title">
+      <h2 id="privacy_section_trash_title">Trash and deletion</h2>
+      <p>When trash is enabled, deleted files may be moved to .fastfile_trash. If the user chooses permanent deletion or empties the trash, recovery through the app may be impossible.</p>
+      <p>If the user separately enables Cleanup Autopilot rules, FastFile can move eligible old Downloads files to trash in the background and permanently remove old trash entries using the selected age limits. Selection uses local file modification and access information and FastFile’s file-opening history. These rules are controlled separately from app cache cleaning; disabling rules does not undo completed operations.</p>
+    </section>
+    <section aria-labelledby="privacy_section_media_title">
+      <h2 id="privacy_section_media_title">Media, PDF tools and plugins</h2>
+      <p>Photos, video, audio, PDF tools, conversion, archiving, extraction, and file viewing are processed locally on the device. Transfers to other apps, devices or optional plugins require a user action.</p>
+      <p>When Cast to TV is started, the selected video or its network address is passed to the chosen Google Cast device. Local video may use a temporary HTTP stream on the local network; this is separate from local HTTPS access. Users select the receiver and stop casting themselves.</p>
+      <p>Plugins are separate Android apps. For a confirmed operation, FastFile exposes a read-only snapshot of the selected file for at most two minutes. Plugin API does not expose FastFile’s private directories or unrestricted file browsing. OCR images are re-encoded without the original EXIF metadata. A plugin may retain delivered data or transfer it using its own Android permissions and services. Review its developer’s privacy policy. Revoking access ends new Plugin API access and transfers controlled by FastFile; it cannot erase data already delivered to the plugin.</p>
+      <p>For faster previews, FastFile may extract archive files to its internal cache and keep thumbnails in memory or a local cache. Previews of hidden images and videos are created after the vault is unlocked; the hidden file list uses separate temporary decrypted copies that are deleted after processing. Thumbnails for this list are kept only in memory during the unlocked session. If the process crashes, temporary copies may remain until cache cleanup. These operations do not send files or thumbnails to the developer’s server.</p>
+      <p>Unused cached files have a shared budget of 20 MiB and are cleaned automatically. Active working copies, files handed to other apps, and data needed for recovery may temporarily use more space. They are protected while in use; unnecessary temporary files are removed after release, and recovery copies are kept until recovery can safely finish.</p>
+    </section>
+    <section aria-labelledby="privacy_section_lock_biometrics_title">
+      <h2 id="privacy_section_lock_biometrics_title">Launch lock and biometrics</h2>
+      <p>Launch lock stores its settings locally. Biometric verification is performed by the Android system component; FastFile does not receive or store fingerprints, face data or other biometric templates.</p>
+    </section>
+    <section aria-labelledby="privacy_section_diagnostics_title">
+      <h2 id="privacy_section_diagnostics_title">Usage and diagnostics</h2>
+      <p>Usage analytics is off by default. In release versions, technical crash and performance diagnostics are on by default until you make a choice. The setting on the Bug report screen controls Firebase Analytics, Crashlytics and Performance Monitoring. Turning it off stops their collection, resets local Analytics data and deletes unsent Crashlytics reports. Data already transmitted is not deleted.</p>
+      <p>Crashlytics may receive the app and Android versions, device model, installation and report identifiers, app state, exception messages, and stack traces. FastFile also sets technical keys for Android API version and device model.</p>
+      <p>Performance Monitoring may collect startup duration, foreground and background time, slow and frozen frame metrics where rendering is supported, and information about the app version, OS and device. Automatic metrics depend on the SDK and device. FastFile adds technical timing measurements for opening sections, search and duplicate scans, directory reading and item counting, copying, moving, deleting, renaming, folder creation, properties retrieval, archive creation and extraction, and selected-entry extraction. Measurements may include processed item and byte counts, cache use, storage category and archive format, failures, cancellations, timeouts, retries and long operations. Network operations are measured by duration, connection latency, transferred bytes and transfer rate. Automatic HTTP/S monitoring applies to supported clients; local file access and media streams whose URLs may contain user filenames or paths are excluded from this instrumentation and do not send their URLs to Performance Monitoring. Custom measurements contain no filenames, file paths or contents, search queries, device addresses, passwords or contact details. Collection follows the existing usage and diagnostics setting.</p>
+      <p>Analytics may receive technical session events and the section_open event with the opened section name, as well as SDK-generated identifiers and usage information.</p>
+      <p>Remote Config fetches parameters when diagnostics are enabled: usage_diagnostics_enabled_default (diagnostics default), show_storage_warning (storage warning), and disable_experimental_features (disable experimental features). The SDK stores fetched values; they do not override the saved user choice. FastFile does not start a new fetch when diagnostics are off. Firebase requests may include an installation identifier, app version, language, and technical network information, including an IP address.</p>
+      <p>FastFile does not add user file contents, filenames, full local paths, or the address book to its own Firebase events and keys. However, automatic exception messages and SDK information may contain additional data if it occurs in an error or request.</p>
+    </section>
+    <section aria-labelledby="privacy_section_purposes_title">
+      <h2 id="privacy_section_purposes_title">Purposes of processing</h2>
+      <p>Technical diagnostics help identify crash causes; performance analysis helps find slow startup and rendering; error information supports fixes. Remote Config is used to receive remote app configuration. Voluntary reports are used to review the described problem or suggestion and reply to the supplied email. Technical usage events help identify the section where an issue occurred.</p>
+    </section>
+    <section aria-labelledby="privacy_section_services_title">
+      <h2 id="privacy_section_services_title">Third-party technical services</h2>
+      <p>Google Firebase is a third-party provider of Analytics, Crashlytics, Performance Monitoring, and Remote Config. Google processes technical data under its own policies. User-selected casting to TV uses Google Cast. Official documents:<br>
+Firebase Privacy and Security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a><br>
+Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+      <p>For versions distributed through Google Play, checks for a newer available version use the Google Play service. A reminder appears on the home page only for a confirmed update, at most once every 24 hours, and can be hidden. Update opens Google Play. The display time is stored locally. Google handles store requests under its policies; this check does not transfer user files, measured cache sizes or settings-screen elements.</p>
+    </section>
+    <section aria-labelledby="privacy_section_reports_title">
+      <h2 id="privacy_section_reports_title">Voluntary bug reports</h2>
+      <p>A report contains the required description, date and time; report type; category and reply email if supplied; FastFile version and package, Android version, manufacturer, device model, board information, and report creation time. The user can include a sanitized diagnostic log and selected screenshots or files with their original data and filenames. A review appears first, then Gmail or the system app chooser opens; the user confirms sending in the selected app. The developer receives this information and email details, including the sender address. Avoid unnecessary personal data; log sanitization cannot guarantee removal of every sensitive detail from arbitrary text and attachments.</p>
+    </section>
+    <section aria-labelledby="privacy_section_security_title">
+      <h2 id="privacy_section_security_title">Storage and protection</h2>
+      <p>Local app data is stored on the device. Archive operations and conversion run locally with files selected by the user. Protected local HTTPS access works only after the user starts it and only within the available network. Firebase technical diagnostic data is transmitted in encrypted form. Launch lock protects access to the FastFile interface but does not replace Android screen lock, device encryption, or backups of important files.</p>
+      <p>Local settings, the private diagnostic log, and temporary files are in app storage. Uninstalling FastFile removes its private Android app data; user files and trash in shared storage are not automatically removed. Some settings may be backed up and restored by Android if system backup is enabled. App backup rules exclude diagnostic logs, protected settings, and the hidden vault.</p>
+      <p>Transferred technical information may be stored by Firebase, and voluntary reports by the developer and email providers. Retention depends on Firebase policies, service settings, and report handling; no fixed period is specified here. Uninstalling the app or disabling diagnostics does not delete data already sent. Processing or deletion questions can be sent to <a href="mailto:solo.developer.help@gmail.com">solo.developer.help@gmail.com</a>; available actions depend on the service and the ability to locate the relevant data.</p>
+      <p>FastFile uses Android system mechanisms for file access; users control permissions. Protective measures reduce risks but cannot provide absolute security.</p>
+      <p>HiddenVault stores encrypted files and an encrypted index in the internal app directory. Viewing and restoring create temporary decrypted copies in the cache; interrupted operations may retain encrypted backups and recovery records. Service cache cleanup must preserve encrypted data when the index fails. The vault password is not sent to the developer. Uninstalling the app removes its internal vault; system backup of HiddenVault is disabled. Save important files outside the vault before uninstalling. The developer cannot recover a forgotten password.</p>
+      <p>FastFile verifies its installed package and signatures locally, without a developer server. Check results and local security events are not sent automatically. A confirmed modification can block regular app functions; an incomplete check may require retrying. Root access alone is not proof that FastFile was modified. Plugin identities and granted capabilities are stored locally in encrypted app storage excluded from Android backup. The internal diagnostic log contains technical event labels and sanitized error traces; file contents, passwords, tokens and arbitrary action details are omitted.</p>
+    </section>
+    <section aria-labelledby="privacy_section_rights_title">
+      <h2 id="privacy_section_rights_title">User choices and privacy questions</h2>
+      <p>Users can opt out of optional automatic diagnostics on the Bug report screen, separately choose logs and attachments for a voluntary report, manage Android permissions, and stop network access or casting. The app has no function for deleting data already sent to Firebase. Privacy, processing, or deletion requests can be sent to <a href="mailto:solo.developer.help@gmail.com">solo.developer.help@gmail.com</a>.</p>
+      <p>Local logging can be disabled in Settings, independently of Firebase diagnostics. Disabling it stops local recording and log export, but does not automatically erase existing files. Plugin access can be revoked, disabled or locally blocked in the plugin screen; this does not revoke the plugin’s separate Android permissions or delete copies already received. Android settings control those permissions and uninstalling the plugin.</p>
+    </section>
+    <section aria-labelledby="privacy_section_children_title">
+      <h2 id="privacy_section_children_title">Children</h2>
+      <p>FastFile is not specifically intended to collect personal data from children. Do not include unnecessary information about children in voluntary reports or attachments. Questions about such data can be sent to the developer at the listed email.</p>
+    </section>
+    <section aria-labelledby="privacy_section_updates_title">
+      <h2 id="privacy_section_updates_title">Policy changes</h2>
+      <p>This policy may be updated when app features, permissions, Firebase diagnostics, file tools, or Google Play requirements change. The current version is shown inside FastFile and may also be published on the developer website.</p>
+    </section>
+    <section aria-labelledby="legal_contact_title">
+      <h2 id="legal_contact_title">Contacts</h2>
+      <p>Developer: SoloDeveloperHelp<br>
+Email: <a href="mailto:solo.developer.help@gmail.com">solo.developer.help@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
