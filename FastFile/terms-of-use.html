@@ -1,45 +1,97 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index,follow">
-<title>Terms of Use — FastFile</title>
-<style>
-:root{color-scheme:light dark;--bg:#f4f5f7;--card:#fff;--text:#202124;--muted:#62666d;--line:#e4e6eb;--accent:#2878e8}
-@media(prefers-color-scheme:dark){:root{--bg:#111318;--card:#1c2028;--text:#f1f3f4;--muted:#b3bac5;--line:#343a46;--accent:#78adff}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-main{width:min(900px,calc(100% - 32px));margin:32px auto;padding:clamp(24px,5vw,56px);background:var(--card);border-radius:24px;box-shadow:0 8px 32px #0000000b}
-h1{font-size:clamp(2rem,5vw,2.65rem);line-height:1.18;letter-spacing:-.035em;margin:0 0 12px} .date{color:var(--muted);margin:0 0 32px}
-section{padding:24px 0;border-top:1px solid var(--line)}h2{font-size:1.25rem;line-height:1.35;margin:0 0 12px}p{margin:0 0 14px}p:last-child{margin-bottom:0}ul{margin:0 0 14px;padding-left:1.35rem}li{padding-left:.15rem;margin:.35rem 0}a{color:var(--accent);overflow-wrap:anywhere}
-footer{border-top:1px solid var(--line);padding-top:20px;margin-top:8px;color:var(--muted);font-size:.95rem}
-@media(max-width:560px){main{width:100%;margin:0;border-radius:0;padding:28px 22px}body{font-size:15.5px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FastFile — Terms of use</title>
+  <style>
+    :root { color-scheme: light dark; --background: #f3f5f8; --surface: #ffffff; --text: #18202e; --muted: #536176; --link: #155bb8; --border: #dce2eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; background: var(--background); color: var(--text); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+    main { max-width: 900px; margin: 0 auto; padding: clamp(20px, 5vw, 48px); border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-bottom: 24px; font-size: .95rem; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.25; }
+    h2 { margin: 32px 0 12px; font-size: 1.25rem; line-height: 1.4; }
+    p { margin: 0 0 16px; }
+    .date { color: var(--muted); }
+    a { color: var(--link); overflow-wrap: anywhere; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    li { margin: 6px 0; }
+    ul { padding-left: 24px; }
+    @media (prefers-color-scheme: dark) { :root { --background: #10151e; --surface: #19212e; --text: #edf2f9; --muted: #b5c1d2; --link: #90c2ff; --border: #334156; } }
+    @media print { body { padding: 0; background: white; color: black; } main { max-width: none; padding: 0; border: 0; } nav { display: none; } a { color: inherit; } }
+  </style>
 </head>
-<body><main>
-<h1>Terms of Use</h1>
-<p class="date">Revision date: 2026-11-13</p>
-<section><h2>1. App purpose</h2><p>FastFile is intended for local file viewing, folder management, search, opening, copying, moving, renaming, deleting, packaging, extraction, conversion, APK/APKS/XAPK/APKM installation, and file access on the local network when started by the user.</p></section>
-<section><h2>2. App use</h2><p>The user agrees to use FastFile lawfully and is responsible for the files they store, open, copy, move, archive, extract, delete, or transfer through Android system functions.</p></section>
-<section><h2>3. Permissions and device limits</h2><p>FastFile operation depends on Android version, system permissions, storage state, file system, manufacturer firmware, and device security restrictions. A full file manager may require MANAGE_EXTERNAL_STORAGE. APK tools may require REQUEST_INSTALL_PACKAGES and installed-app visibility.</p>
-<p>Compatibility and feature availability also depend on the manufacturer, device model, Android version, firmware, file system, and system restrictions. Some features may be limited or unavailable on particular devices.</p>
-<p>Local integrity checks may block normal functions after a confirmed modification of FastFile; an incomplete check may request a retry. These checks do not require a developer server. Root access alone is not treated as proof of modification. No protective measure guarantees the safety of every file, plugin or device.</p></section>
-<section><h2>4. File operations</h2><p>Before copying, moving, renaming, packaging, extracting, converting, or deleting files, the user should make sure the correct items are selected and important data is backed up.</p>
-<p>Users are responsible for selecting the correct files and folders, backing up important data, and the consequences of deletion, moving, renaming, conversion, and other operations. Confirming an operation does not replace checking the selection or making backups.</p>
-<p>Opening an image or video depends on the available Android decoder, codec and file condition. A file extension alone does not guarantee that it can be opened. Archiving video and audio preserves the original bytes and may barely reduce size; extract a compressed file before playback. Keep the HiddenVault password and independent backups: uninstalling removes the internal vault and the developer cannot recover a forgotten password.</p>
-<p>Faster packing modes may produce a larger archive while preserving the original bytes. Actual speed and compression ratio depend on the format, file type and device.</p>
-<p>Unused cached files have a shared budget of 20 MiB and are cleaned automatically. Active working copies, files handed to other apps, and data needed for recovery may temporarily use more space. They are protected while in use; unnecessary temporary files are removed after release, and recovery copies are kept until recovery can safely finish.</p></section>
-<section><h2>5. Trash</h2><p>When trash is enabled, FastFile may move deleted files to .fastfile_trash. If trash is disabled, emptied, or a file is permanently deleted, recovery through the app may be impossible.</p></section>
-<section><h2>6. Opening and sharing files</h2><p>When the user chooses Open in another app, Share, APK installation, or protected local HTTPS access, the file is handled by the app, Android system component, or local-network device selected by the user. FastFile does not control third-party app actions after data is transferred.</p>
-<p>Users start local network access themselves and control its use. Grant access only to trusted devices on a trusted network and stop it after use. The same applies to selected casting to TV; its local HTTP stream is not equivalent to HTTPS access.</p>
-<p>After a file is passed through Android system functions, FastFile is not responsible for its further processing by third-party apps, which depends on their policies and permissions. Users choose the recipient and transfer method.</p>
-<p>Optional plugins are separate apps. Enable only the capabilities you need after reviewing the declared developer, package, version, signing certificates and requested permissions. Every selected-file operation requires confirmation. Unknown plugins are not official and have limited FastFile capabilities. Review the recipient’s privacy policy and verify its results before relying on them. Revoking FastFile access stops new API access and FastFile transfers, but does not erase already delivered data or revoke the plugin’s Android permissions. A valid signature or trust label is not a guarantee of safe or correct processing.</p></section>
-<section><h2>7. Liability limits</h2><p>FastFile is provided as a tool for local file work. The user is responsible for data safety, backups, and the consequences of selected file operations.</p>
-<p>The app does not back up all user data or guarantee recovery after every operation or system failure. Users are responsible for their data and backups; system restrictions can affect the tool’s results.</p>
-<p>These terms do not limit consumer rights or developer liability that cannot be excluded or limited under applicable law.</p></section>
-<section><h2>8. Updates and terms changes</h2><p>FastFile may check for updates through Google Play. If a new version is available, the app may show a required update screen with a link to Google Play. These terms may change with app features, Firebase diagnostics, file tools, or Google Play requirements. Continuing to use FastFile after an update means accepting the current terms shown in the app or on the developer website.</p></section>
-<section><h2>9. Diagnostics and third-party services</h2><p>FastFile may use Firebase Crashlytics, Firebase Performance Monitoring and Firebase Remote Config for technical diagnostics, performance analysis and remote configuration. Firebase may process technical data as described in the privacy policy. The Usage and diagnostics setting can be changed on the Bug report screen.</p>
-<p>Google Firebase provides these technical services; Firebase Analytics is also used when diagnostics are enabled. Data, purposes, user choices, and storage are explained in the privacy policy. Disabling diagnostics does not delete data already sent to the services.</p></section>
-<section><h2>10. Contacts</h2><p>Developer: SoloDeveloperHelp<br>Email: solo.developer.help@gmail.com</p></section>
-<footer>FastFile · SoloDeveloperHelp</footer>
-</main></body></html>
+<body>
+  <main>
+    <nav aria-label="Legal documents">
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms-of-use.html" aria-current="page">Terms of use</a>
+    </nav>
+    <header>
+      <h1>FastFile — Terms of use</h1>
+      <p class="date">Revision date: 2026-12-16</p>
+    </header>
+    <section aria-labelledby="terms_section_purpose_title">
+      <h2 id="terms_section_purpose_title">1. App purpose</h2>
+      <p>FastFile is intended for local file viewing, folder management, search, opening, copying, moving, renaming, deleting, packaging, extraction, conversion, APK/APKS/XAPK/APKM installation, and file access on the local network when started by the user.</p>
+    </section>
+    <section aria-labelledby="terms_section_use_title">
+      <h2 id="terms_section_use_title">2. App use</h2>
+      <p>The user agrees to use FastFile lawfully and is responsible for the files they store, open, copy, move, archive, extract, delete, or transfer through Android system functions.</p>
+    </section>
+    <section aria-labelledby="terms_section_permissions_title">
+      <h2 id="terms_section_permissions_title">3. Permissions and device limits</h2>
+      <p>FastFile operation depends on Android version, system permissions, storage state, file system, manufacturer firmware, and device security restrictions. A full file manager may require MANAGE_EXTERNAL_STORAGE. APK tools may require REQUEST_INSTALL_PACKAGES and installed-app visibility.</p>
+      <p>Compatibility and feature availability also depend on the manufacturer, device model, Android version, firmware, file system, and system restrictions. Some features may be limited or unavailable on particular devices.</p>
+      <p>Local integrity checks may block normal functions after a confirmed modification of FastFile; an incomplete check may request a retry. These checks do not require a developer server. Root access alone is not treated as proof of modification. No protective measure guarantees the safety of every file, plugin or device.</p>
+    </section>
+    <section aria-labelledby="terms_section_cleanup_title">
+      <h2 id="terms_section_cleanup_title">4. Cache cleaning and Cleanup Autopilot</h2>
+      <p>Cleaning other apps’ cache requires usage access, an enabled Accessibility service and a separate user start. FastFile processes listed apps with more than 10 MB of cache and selects the cache-cleaning action rather than deletion of all app data. Apps can recreate cache and may need to download temporary material again. The close button stops subsequent actions but does not undo completed cleaning. RAM figures are informational.</p>
+      <p>System button names and positions, available sizes, speed and results depend on Android and firmware, including Samsung and Xiaomi/HyperOS. Actions require recognized controls; a failure to clean is not counted as a successful cleanup. Identical timing and results on every device are not guaranteed.</p>
+      <p>Autopilot rules for old Downloads files and trash are enabled separately. They can run in the background using the selected age limits, move eligible old files to trash and permanently remove old trash entries. Scheduling depends on Android. Check the limits and keep backups before enabling rules; disabling them does not restore already deleted files.</p>
+    </section>
+    <section aria-labelledby="terms_section_file_ops_title">
+      <h2 id="terms_section_file_ops_title">5. File operations</h2>
+      <p>Before copying, moving, renaming, packaging, extracting, converting, or deleting files, the user should make sure the correct items are selected and important data is backed up.</p>
+      <p>Users are responsible for selecting the correct files and folders, backing up important data, and the consequences of deletion, moving, renaming, conversion, and other operations. Confirming an operation does not replace checking the selection or making backups.</p>
+      <p>Opening an image or video depends on the available Android decoder, codec and file condition. A file extension alone does not guarantee that it can be opened. Archiving video and audio preserves the original bytes and may barely reduce size; extract a compressed file before playback. Keep the HiddenVault password and independent backups: uninstalling removes the internal vault and the developer cannot recover a forgotten password.</p>
+      <p>Faster packing modes may produce a larger archive while preserving the original bytes. Actual speed and compression ratio depend on the format, file type and device.</p>
+      <p>Unused cached files have a shared budget of 20 MiB and are cleaned automatically. Active working copies, files handed to other apps, and data needed for recovery may temporarily use more space. They are protected while in use; unnecessary temporary files are removed after release, and recovery copies are kept until recovery can safely finish.</p>
+    </section>
+    <section aria-labelledby="terms_section_trash_title">
+      <h2 id="terms_section_trash_title">6. Trash</h2>
+      <p>When trash is enabled, FastFile may move deleted files to .fastfile_trash. If trash is disabled, emptied, or a file is permanently deleted, recovery through the app may be impossible.</p>
+    </section>
+    <section aria-labelledby="terms_section_external_title">
+      <h2 id="terms_section_external_title">7. Opening and sharing files</h2>
+      <p>When the user chooses Open in another app, Share, APK installation, or protected local HTTPS access, the file is handled by the app, Android system component, or local-network device selected by the user. FastFile does not control third-party app actions after data is transferred.</p>
+      <p>Users start local network access themselves and control its use. Grant access only to trusted devices on a trusted network and stop it after use. The same applies to selected casting to TV; its local HTTP stream is not equivalent to HTTPS access.</p>
+      <p>After a file is passed through Android system functions, FastFile is not responsible for its further processing by third-party apps, which depends on their policies and permissions. Users choose the recipient and transfer method.</p>
+      <p>Optional plugins are separate apps. Enable only the capabilities you need after reviewing the declared developer, package, version, signing certificates and requested permissions. Every selected-file operation requires confirmation. Unknown plugins are not official and have limited FastFile capabilities. Review the recipient’s privacy policy and verify its results before relying on them. Revoking FastFile access stops new API access and FastFile transfers, but does not erase already delivered data or revoke the plugin’s Android permissions. A valid signature or trust label is not a guarantee of safe or correct processing.</p>
+    </section>
+    <section aria-labelledby="terms_section_limits_title">
+      <h2 id="terms_section_limits_title">8. Liability limits</h2>
+      <p>FastFile is provided as a tool for local file work. The user is responsible for data safety, backups, and the consequences of selected file operations.</p>
+      <p>The app does not back up all user data or guarantee recovery after every operation or system failure. Users are responsible for their data and backups; system restrictions can affect the tool’s results.</p>
+      <p>These terms do not limit consumer rights or developer liability that cannot be excluded or limited under applicable law.</p>
+    </section>
+    <section aria-labelledby="terms_section_changes_title">
+      <h2 id="terms_section_changes_title">9. Updates and terms changes</h2>
+      <p>In Google Play versions, FastFile may check for a newer available version. An optional reminder appears on the home page at most once every 24 hours; Hide postpones the reminder and Update opens Google Play. Release availability and installation depend on the store, device and distribution channel. The reminder does not require a purchase or mandatory installation to continue using the app. These terms may change with app features or applicable requirements. The current dated revision is available in the app and on the developer website.</p>
+    </section>
+    <section aria-labelledby="terms_section_services_title">
+      <h2 id="terms_section_services_title">10. Diagnostics and third-party services</h2>
+      <p>FastFile may use Firebase Crashlytics, Firebase Performance Monitoring and Firebase Remote Config for technical diagnostics, performance analysis and remote configuration. Firebase may process technical data as described in the privacy policy. The Usage and diagnostics setting can be changed on the Bug report screen.</p>
+      <p>Google Firebase provides these technical services; Firebase Analytics is also used when diagnostics are enabled. Data, purposes, user choices, and storage are explained in the privacy policy. Disabling diagnostics does not delete data already sent to the services.</p>
+    </section>
+    <section aria-labelledby="terms_section_contact_title">
+      <h2 id="terms_section_contact_title">11. Contacts</h2>
+      <p>Developer: SoloDeveloperHelp<br>
+Email: <a href="mailto:solo.developer.help@gmail.com">solo.developer.help@gmail.com</a></p>
+    </section>
+  </main>
+</body>
+</html>
