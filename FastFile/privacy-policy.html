@@ -31,7 +31,7 @@
     </nav>
     <header>
       <h1>FastFile — Privacy policy</h1>
-      <p class="date">Revision date: 2026-12-16</p>
+      <p class="date">Revision date: 2026-12-21</p>
     </header>
     <section aria-labelledby="privacy_section_about_title">
       <h2 id="privacy_section_about_title">About the app</h2>
@@ -73,6 +73,8 @@
       <p>The automatic cleaning sequence is optional and starts only when the user presses Clear cache. The user must separately enable the FastFile service in Android Accessibility settings. Enabling the service alone does not start cleaning.</p>
       <p>During a started cleaning session, the service reads interface elements on system app-settings pages and the corresponding manufacturer components: labels, element identifiers, button availability and screen bounds. It opens the target app’s storage page, presses Clear cache and a cache-specific confirmation when needed, checks the result, and continues to the next app. Presses use Accessibility actions or gestures. Processing and actions are limited to supported system settings pages; the service is not used to read messages or user file contents. FastFile does not automatically send these screen trees to the developer.</p>
       <p>A progress overlay shows the app name, stage and progress. Its close button stops further cleaning and returns to FastFile; cache already cleared is not restored. The user controls the service permission and can disable it in Accessibility settings. When local logging is enabled, app package names, stages, cache sizes and operation results may be recorded; logging is explained below.</p>
+      <p>Before opening the service settings or allowing cleaning to start, FastFile shows a separate disclosure about its use of the Android AccessibilityService API. Consent is saved only after you press Agree and continue; enabling the service and starting each cleanup are separate actions. Declining does not restrict the other file manager functions. You can withdraw consent in the Cache dialog: further cleaning stops and FastFile requests that Android disable its service. You can also disable the service manually in Android Accessibility settings.</p>
+      <p>Screen element text and content descriptions are processed temporarily in device memory, are not saved in logs and are not sent to Firebase or the developer. Outside a started cleanup, event subscriptions and access to additional interactive windows are disabled; events are not processed and screen elements are not read. The service does not capture screenshots. If local logging is enabled, app package names, cache sizes, stages and results may be recorded; these logs are not sent automatically. The accepted disclosure version is stored in private app settings and excluded from cloud backup and device transfer; changes to the disclosed access or purpose require new consent.</p>
     </section>
     <section aria-labelledby="privacy_section_trash_title">
       <h2 id="privacy_section_trash_title">Trash and deletion</h2>
